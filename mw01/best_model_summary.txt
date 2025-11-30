@@ -1,34 +1,32 @@
                             OLS Regression Results                            
 ==============================================================================
-Dep. Variable:               range_km   R-squared:                       0.970
-Model:                            OLS   Adj. R-squared:                  0.970
-Method:                 Least Squares   F-statistic:                     1764.
-Date:                Tue, 18 Nov 2025   Prob (F-statistic):               0.00
-Time:                        13:33:15   Log-Likelihood:                 696.61
-No. Observations:                 442   AIC:                            -1375.
-Df Residuals:                     433   BIC:                            -1338.
-Df Model:                           8                                         
+Dep. Variable:               range_km   R-squared:                       0.956
+Model:                            OLS   Adj. R-squared:                  0.955
+Method:                 Least Squares   F-statistic:                     970.7
+Date:                Sun, 30 Nov 2025   Prob (F-statistic):          1.36e-178
+Time:                        23:52:13   Log-Likelihood:                 460.93
+No. Observations:                 275   AIC:                            -907.9
+Df Residuals:                     268   BIC:                            -882.6
+Df Model:                           6                                         
 Covariance Type:            nonrobust                                         
 ==============================================================================================
                                  coef    std err          t      P>|t|      [0.025      0.975]
 ----------------------------------------------------------------------------------------------
-const                         13.4856      0.826     16.317      0.000      11.861      15.110
-log1p_battery_capacity_kWh     0.9827      0.017     57.539      0.000       0.949       1.016
-log1p_height_mm               -1.0041      0.061    -16.450      0.000      -1.124      -0.884
-log1p_efficiency_wh_per_km    -0.3828      0.024    -16.245      0.000      -0.429      -0.337
-log1p_length_mm                0.0901      0.073      1.227      0.220      -0.054       0.234
-log1p_towing_capacity_kg       0.0058      0.001      5.810      0.000       0.004       0.008
-log1p_torque_nm                0.0034      0.015      0.221      0.825      -0.027       0.034
-log1p_width_mm                -0.4327      0.147     -2.950      0.003      -0.721      -0.144
-log1p_acceleration_0_100_s     0.0257      0.023      1.134      0.258      -0.019       0.070
+const                         14.2807      1.163     12.276      0.000      11.990      16.571
+log1p_efficiency_wh_per_km    -0.3822      0.031    -12.440      0.000      -0.443      -0.322
+log1p_cargo_volume_l           0.1114      0.019      5.876      0.000       0.074       0.149
+log1p_height_mm               -0.9884      0.075    -13.098      0.000      -1.137      -0.840
+log1p_width_mm                -0.8357      0.187     -4.475      0.000      -1.203      -0.468
+log1p_length_mm                0.2921      0.107      2.732      0.007       0.082       0.503
+log1p_battery_capacity_kWh     0.9464      0.020     47.323      0.000       0.907       0.986
 ==============================================================================
-Omnibus:                        4.608   Durbin-Watson:                   0.737
-Prob(Omnibus):                  0.100   Jarque-Bera (JB):                4.555
-Skew:                           0.215   Prob(JB):                        0.103
-Kurtosis:                       2.750   Cond. No.                     6.01e+03
+Omnibus:                        2.230   Durbin-Watson:                   0.781
+Prob(Omnibus):                  0.328   Jarque-Bera (JB):                1.810
+Skew:                           0.036   Prob(JB):                        0.405
+Kurtosis:                       2.609   Cond. No.                     6.90e+03
 ==============================================================================
 
 Notes:
 [1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
-[2] The condition number is large, 6.01e+03. This might indicate that there are
+[2] The condition number is large, 6.9e+03. This might indicate that there are
 strong multicollinearity or other numerical problems.
